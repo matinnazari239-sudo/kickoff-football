@@ -1,3 +1,4 @@
+
 exports.handler = async () => {
   const API_KEY = process.env.API_FOOTBALL_KEY;
 
@@ -9,8 +10,10 @@ exports.handler = async () => {
   }
 
   try {
+    const today = new Date().toISOString().slice(0, 10);
+
     const response = await fetch(
-      "https://v3.football.api-sports.io/fixtures?live=all",
+      `https://v3.football.api-sports.io/fixtures?date=${today}`,
       {
         headers: {
           "x-apisports-key": API_KEY
@@ -28,6 +31,7 @@ exports.handler = async () => {
       },
       body: JSON.stringify(data)
     };
+
   } catch (error) {
     return {
       statusCode: 500,
