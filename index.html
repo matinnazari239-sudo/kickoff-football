@@ -1,137 +1,343 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
-  <title>KICKOFF | Where Football Begins</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>KICKOFF | Where Football Begins</title>
 
-    body {
-      background: #080808;
-      color: #ffffff;
-      font-family: Arial, sans-serif;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-    header {
-      height: 85px;
-      padding: 0 7%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid #252525;
-    }
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
 
-    .logo {
-      color: #d6ad55;
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 3px;
-    }
+header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #252525;
+  background: #0b0b0b;
+}
 
-    nav {
-      display: flex;
-      gap: 25px;
-    }
+.logo {
+  color: #d6ad55;
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
 
-    nav a {
-      color: #aaa;
-      text-decoration: none;
-      font-size: 14px;
-    }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
 
-    nav a:hover {
-      color: #d6ad55;
-    }
+nav a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
 
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 30px;
-    }
+nav a:hover {
+  color: #d6ad55;
+}
 
-    .hero h1 {
-      font-size: clamp(45px, 9vw, 95px);
-      letter-spacing: 8px;
-      color: #d6ad55;
-    }
+.lang {
+  background: transparent;
+  border: 1px solid #d6ad55;
+  color: #d6ad55;
+  padding: 9px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
 
-    .hero p {
-      margin-top: 20px;
-      color: #aaa;
-      font-size: 18px;
-      letter-spacing: 3px;
-    }
+.hero {
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 35px 15px;
+  background: radial-gradient(ellipse at center, #242016 0%, #080808 70%);
+}
 
-    .line {
-      width: 75px;
-      height: 3px;
-      background: #d6ad55;
-      margin-top: 30px;
-    }
+.hero h1 {
+  font-size: clamp(48px, 9vw, 95px);
+  letter-spacing: 8px;
+  color: #d6ad55;
+}
 
-    .section {
-      text-align: center;
-      padding: 60px 20px;
-      border-top: 1px solid #252525;
-    }
+.hero p {
+  margin-top: 20px;
+  color: #bbb;
+  letter-spacing: 3px;
+  font-size: 17px;
+}
 
-    .section h2 {
-      color: #d6ad55;
-      margin-bottom: 15px;
-    }
+.line {
+  width: 75px;
+  height: 3px;
+  background: #d6ad55;
+  margin-top: 28px;
+}
 
-    .section p {
-      color: #888;
-    }
+.container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #666;
-      border-top: 1px solid #252525;
-      font-size: 12px;
-    }
-  </style>
+.section {
+  padding: 45px 0;
+}
+
+.section-title {
+  color: #d6ad55;
+  font-size: 23px;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: linear-gradient(145deg, #171717, #101010);
+  border: 1px solid #303030;
+  border-radius: 12px;
+  padding: 25px 18px;
+  text-align: center;
+}
+
+.card h3 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 17px;
+}
+
+.card p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.card:hover {
+  border-color: #d6ad55;
+}
+
+.welcome {
+  color: #aaa;
+  line-height: 2;
+  padding: 25px;
+  background: #111;
+  border-radius: 10px;
+  border: 1px solid #292929;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #777;
+  border-top: 1px solid #292929;
+  font-size: 12px;
+}
+
+body[dir="rtl"] nav {
+  direction: rtl;
+}
+
+@media(max-width: 650px) {
+  header {
+    height: auto;
+    min-height: 75px;
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .container {
+    width: 90%;
+  }
+}
+</style>
 </head>
-<body>
 
-  <header>
-    <div class="logo">K/O</div>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Matches</a>
-      <a href="#">News</a>
-      <a href="#">Leagues</a>
-    </nav>
-  </header>
+<body dir="ltr">
 
-  <main>
-    <section class="hero">
-      <h1>KICKOFF</h1>
-      <p>WHERE FOOTBALL BEGINS</p>
-      <div class="line"></div>
-    </section>
+<header>
+  <div class="logo">K/O</div>
 
-    <section class="section">
-      <h2>Football World</h2>
-      <p>Your home for everything football.</p>
-    </section>
-  </main>
+  <nav>
+    <a href="#" data-key="home">Home</a>
+    <a href="#matches" data-key="matches">Matches</a>
+    <a href="#news" data-key="news">News</a>
+    <a href="#leagues" data-key="leagues">Leagues</a>
+  </nav>
 
-  <footer>
-    © 2026 KICKOFF. ALL RIGHTS RESERVED.
-  </footer>
+  <button class="lang" onclick="toggleLanguage()">FA | EN</button>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>KICKOFF</h1>
+  <p>WHERE FOOTBALL BEGINS</p>
+  <div class="line"></div>
+</section>
+
+<div class="container">
+
+<section class="section" id="matches">
+  <h2 class="section-title" data-key="matchTitle">
+    Football Matches
+  </h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3 data-key="today">Today's Matches</h3>
+      <p data-key="todayDesc">Discover football matches from around the world.</p>
+    </div>
+
+    <div class="card">
+      <h3 data-key="live">Live Scores</h3>
+      <p data-key="liveDesc">Follow match results and live updates.</p>
+    </div>
+
+    <div class="card">
+      <h3 data-key="results">Results</h3>
+      <p data-key="resultsDesc">Explore the latest football results.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <h2 class="section-title" data-key="newsTitle">
+    Football News
+  </h2>
+  <div class="welcome" data-key="newsDesc">
+    The latest football news, transfers and stories from around the world.
+  </div>
+</section>
+
+<section class="section" id="leagues">
+  <h2 class="section-title" data-key="leagueTitle">
+    Popular Leagues
+  </h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Premier League</h3>
+      <p>England</p>
+    </div>
+
+    <div class="card">
+      <h3>La Liga</h3>
+      <p>Spain</p>
+    </div>
+
+    <div class="card">
+      <h3>Serie A</h3>
+      <p>Italy</p>
+    </div>
+
+    <div class="card">
+      <h3>Bundesliga</h3>
+      <p>Germany</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer>
+  © 2026 KICKOFF. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+let currentLanguage = "en";
+
+const translations = {
+  en: {
+    home: "Home",
+    matches: "Matches",
+    news: "News",
+    leagues: "Leagues",
+    matchTitle: "Football Matches",
+    today: "Today's Matches",
+    todayDesc: "Discover football matches from around the world.",
+    live: "Live Scores",
+    liveDesc: "Follow match results and live updates.",
+    results: "Results",
+    resultsDesc: "Explore the latest football results.",
+    newsTitle: "Football News",
+    newsDesc: "The latest football news, transfers and stories from around the world.",
+    leagueTitle: "Popular Leagues"
+  },
+  fa: {
+    home: "خانه",
+    matches: "مسابقات",
+    news: "اخبار",
+    leagues: "لیگ‌ها",
+    matchTitle: "مسابقات فوتبال",
+    today: "بازی‌های امروز",
+    todayDesc: "مسابقات فوتبال از سراسر جهان را کشف کنید.",
+    live: "نتایج زنده",
+    liveDesc: "نتایج مسابقات و اتفاقات زنده را دنبال کنید.",
+    results: "نتایج",
+    resultsDesc: "آخرین نتایج فوتبال را مشاهده کنید.",
+    newsTitle: "اخبار فوتبال",
+    newsDesc: "جدیدترین اخبار فوتبال، نقل‌وانتقالات و داستان‌های دنیای فوتبال.",
+    leagueTitle: "لیگ‌های محبوب"
+  }
+};
+
+function toggleLanguage() {
+  currentLanguage = currentLanguage === "en" ? "fa" : "en";
+
+  document.documentElement.lang = currentLanguage;
+  document.documentElement.dir =
+    currentLanguage === "fa" ? "rtl" : "ltr";
+
+  document.body.dir =
+    currentLanguage === "fa" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-key]").forEach(element => {
+    const key = element.dataset.key;
+    element.textContent = translations[currentLanguage][key];
+  });
+
+  document.querySelector(".lang").textContent =
+    currentLanguage === "fa" ? "FA | EN" : "EN | FA";
+}
+</script>
 
 </body>
 </html>
+
