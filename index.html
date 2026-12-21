@@ -8,182 +8,52 @@
 <title>KICKOFF | Where Football Begins</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background: #080808;
-  color: #fff;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  height: 85px;
-  padding: 0 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #252525;
-  background: #0b0b0b;
-}
-
-.logo {
-  color: #d6ad55;
-  font-size: 29px;
-  font-weight: 900;
-  letter-spacing: 3px;
-}
-
-nav {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-}
-
-nav a {
-  color: #aaa;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #d6ad55;
-}
-
-.lang {
-  background: transparent;
-  border: 1px solid #d6ad55;
-  color: #d6ad55;
-  padding: 9px 15px;
-  cursor: pointer;
-  border-radius: 5px;
-  font-weight: bold;
-}
-
-.hero {
-  min-height: 390px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 35px 15px;
-  background: radial-gradient(ellipse at center, #242016 0%, #080808 70%);
-}
-
-.hero h1 {
-  font-size: clamp(48px, 9vw, 95px);
-  letter-spacing: 8px;
-  color: #d6ad55;
-}
-
-.hero p {
-  margin-top: 20px;
-  color: #bbb;
-  letter-spacing: 3px;
-  font-size: 17px;
-}
-
-.line {
-  width: 75px;
-  height: 3px;
-  background: #d6ad55;
-  margin-top: 28px;
-}
-
-.container {
-  width: 86%;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.section {
-  padding: 45px 0;
-}
-
-.section-title {
-  color: #d6ad55;
-  font-size: 23px;
-  margin-bottom: 25px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 18px;
-}
-
-.card {
-  background: linear-gradient(145deg, #171717, #101010);
-  border: 1px solid #303030;
-  border-radius: 12px;
-  padding: 25px 18px;
-  text-align: center;
-}
-
-.card h3 {
-  color: #fff;
-  margin-bottom: 12px;
-  font-size: 17px;
-}
-
-.card p {
-  color: #888;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.card:hover {
-  border-color: #d6ad55;
-}
-
-.welcome {
-  color: #aaa;
-  line-height: 2;
-  padding: 25px;
-  background: #111;
-  border-radius: 10px;
-  border: 1px solid #292929;
-}
-
-footer {
-  text-align: center;
-  padding: 30px;
-  color: #777;
-  border-top: 1px solid #292929;
-  font-size: 12px;
-}
-
-body[dir="rtl"] nav {
-  direction: rtl;
-}
-
-@media(max-width: 650px) {
-  header {
-    height: auto;
-    min-height: 75px;
-    padding: 15px 5%;
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  nav {
-    order: 3;
-    width: 100%;
-    justify-content: space-between;
-    gap: 8px;
-  }
-
-  nav a {
-    font-size: 12px;
-  }
-
-  .container {
-    width: 90%;
-  }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080808;color:#fff;font-family:Arial,sans-serif}
+header{min-height:78px;padding:14px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #252525;background:#0b0b0b}
+.logo{color:#d6ad55;font-size:28px;font-weight:900;letter-spacing:3px}
+nav{display:flex;gap:24px;align-items:center}
+nav a{color:#aaa;text-decoration:none;font-size:14px}
+nav a:hover{color:#d6ad55}
+.lang{background:transparent;border:1px solid #d6ad55;color:#d6ad55;padding:9px 14px;cursor:pointer;border-radius:5px;font-weight:bold}
+.hero{min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 15px;background:radial-gradient(ellipse at center,#242016 0%,#080808 70%)}
+.hero h1{font-size:clamp(46px,9vw,88px);letter-spacing:8px;color:#d6ad55}
+.hero p{margin-top:16px;color:#bbb;letter-spacing:3px;font-size:15px}
+.line{width:75px;height:3px;background:#d6ad55;margin-top:24px}
+.container{width:90%;max-width:1200px;margin:0 auto}
+.section{padding:42px 0}
+.section-title{color:#d6ad55;font-size:23px;margin-bottom:20px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.section-head .section-title{margin:0}
+.status{color:#d6ad55;font-size:12px;letter-spacing:1px}
+.matches-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.match-card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #303030;border-radius:12px;padding:17px}
+.match-top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#999;font-size:12px;margin-bottom:17px}
+.league{display:flex;align-items:center;gap:8px;min-width:0}
+.league img{width:20px;height:20px;object-fit:contain}
+.league span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.live-tag{color:#ff6969;font-weight:bold;white-space:nowrap}
+.teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.team{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;min-width:0}
+.team img{width:38px;height:38px;object-fit:contain}
+.team-name{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.score{font-size:25px;font-weight:800;white-space:nowrap;color:#fff}
+.match-foot{border-top:1px solid #292929;margin-top:16px;padding-top:11px;color:#999;font-size:11px;text-align:center}
+.empty,.welcome{color:#aaa;line-height:1.9;padding:22px;background:#111;border-radius:10px;border:1px solid #292929}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#171717,#101010);border:1px solid #303030;border-radius:12px;padding:22px 18px;text-align:center}
+.card h3{margin-bottom:10px;font-size:16px}
+.card p{color:#888;font-size:13px;line-height:1.8}
+footer{text-align:center;padding:28px;color:#777;border-top:1px solid #292929;font-size:12px}
+body[dir=rtl] nav{direction:rtl}
+body[dir=rtl] .match-top{direction:rtl}
+@media(max-width:650px){
+header{justify-content:center;flex-wrap:wrap;padding:14px 5%}
+nav{order:3;width:100%;justify-content:space-between;gap:8px}
+nav a{font-size:12px}
+.hero{min-height:250px}
+.container{width:92%}
+.section{padding:30px 0}
 }
 </style>
 </head>
@@ -191,153 +61,187 @@ body[dir="rtl"] nav {
 <body dir="ltr">
 
 <header>
-  <div class="logo">K/O</div>
-
-  <nav>
-    <a href="#" data-key="home">Home</a>
-    <a href="#matches" data-key="matches">Matches</a>
-    <a href="#news" data-key="news">News</a>
-    <a href="#leagues" data-key="leagues">Leagues</a>
-  </nav>
-
-  <button class="lang" onclick="toggleLanguage()">FA | EN</button>
+<div class="logo">K/O</div>
+<nav>
+<a href="#" data-key="home">Home</a>
+<a href="#matches" data-key="matches">Matches</a>
+<a href="#news" data-key="news">News</a>
+<a href="#leagues" data-key="leagues">Leagues</a>
+</nav>
+<button class="lang" onclick="toggleLanguage()">FA | EN</button>
 </header>
 
 <main>
-
 <section class="hero">
-  <h1>KICKOFF</h1>
-  <p>WHERE FOOTBALL BEGINS</p>
-  <div class="line"></div>
+<h1>KICKOFF</h1>
+<p>WHERE FOOTBALL BEGINS</p>
+<div class="line"></div>
 </section>
 
 <div class="container">
 
 <section class="section" id="matches">
-  <h2 class="section-title" data-key="matchTitle">
-    Football Matches
-  </h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3 data-key="today">Today's Matches</h3>
-      <p data-key="todayDesc">Discover football matches from around the world.</p>
-    </div>
-
-    <div class="card">
-      <h3 data-key="live">Live Scores</h3>
-      <p data-key="liveDesc">Follow match results and live updates.</p>
-    </div>
-
-    <div class="card">
-      <h3 data-key="results">Results</h3>
-      <p data-key="resultsDesc">Explore the latest football results.</p>
-    </div>
-  </div>
+<div class="section-head">
+<h2 class="section-title" data-key="liveMatches">Live Matches</h2>
+<span class="status" id="refreshStatus">● LIVE</span>
+</div>
+<div id="matchesList" class="matches-grid">
+<div class="empty" data-key="loading">Loading live matches...</div>
+</div>
 </section>
 
 <section class="section" id="news">
-  <h2 class="section-title" data-key="newsTitle">
-    Football News
-  </h2>
-  <div class="welcome" data-key="newsDesc">
-    The latest football news, transfers and stories from around the world.
-  </div>
+<h2 class="section-title" data-key="newsTitle">Football News</h2>
+<div class="welcome" data-key="newsDesc">
+The latest football news, transfers and stories from around the world.
+</div>
 </section>
 
 <section class="section" id="leagues">
-  <h2 class="section-title" data-key="leagueTitle">
-    Popular Leagues
-  </h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Premier League</h3>
-      <p>England</p>
-    </div>
-
-    <div class="card">
-      <h3>La Liga</h3>
-      <p>Spain</p>
-    </div>
-
-    <div class="card">
-      <h3>Serie A</h3>
-      <p>Italy</p>
-    </div>
-
-    <div class="card">
-      <h3>Bundesliga</h3>
-      <p>Germany</p>
-    </div>
-  </div>
+<h2 class="section-title" data-key="leagueTitle">Popular Leagues</h2>
+<div class="cards">
+<div class="card"><h3>Premier League</h3><p>England</p></div>
+<div class="card"><h3>La Liga</h3><p>Spain</p></div>
+<div class="card"><h3>Serie A</h3><p>Italy</p></div>
+<div class="card"><h3>Bundesliga</h3><p>Germany</p></div>
+</div>
 </section>
 
 </div>
 </main>
 
-<footer>
-  © 2026 KICKOFF. ALL RIGHTS RESERVED.
-</footer>
+<footer>© 2026 KICKOFF. ALL RIGHTS RESERVED.</footer>
 
 <script>
-let currentLanguage = "en";
+let currentLanguage="en";
 
-const translations = {
-  en: {
-    home: "Home",
-    matches: "Matches",
-    news: "News",
-    leagues: "Leagues",
-    matchTitle: "Football Matches",
-    today: "Today's Matches",
-    todayDesc: "Discover football matches from around the world.",
-    live: "Live Scores",
-    liveDesc: "Follow match results and live updates.",
-    results: "Results",
-    resultsDesc: "Explore the latest football results.",
-    newsTitle: "Football News",
-    newsDesc: "The latest football news, transfers and stories from around the world.",
-    leagueTitle: "Popular Leagues"
-  },
-  fa: {
-    home: "خانه",
-    matches: "مسابقات",
-    news: "اخبار",
-    leagues: "لیگ‌ها",
-    matchTitle: "مسابقات فوتبال",
-    today: "بازی‌های امروز",
-    todayDesc: "مسابقات فوتبال از سراسر جهان را کشف کنید.",
-    live: "نتایج زنده",
-    liveDesc: "نتایج مسابقات و اتفاقات زنده را دنبال کنید.",
-    results: "نتایج",
-    resultsDesc: "آخرین نتایج فوتبال را مشاهده کنید.",
-    newsTitle: "اخبار فوتبال",
-    newsDesc: "جدیدترین اخبار فوتبال، نقل‌وانتقالات و داستان‌های دنیای فوتبال.",
-    leagueTitle: "لیگ‌های محبوب"
-  }
+const translations={
+en:{
+home:"Home",matches:"Matches",news:"News",leagues:"Leagues",
+liveMatches:"Live Matches",
+loading:"Loading live matches...",
+noMatches:"There are no live matches right now.",
+loadError:"Could not load matches. Please try again later.",
+newsTitle:"Football News",
+newsDesc:"The latest football news, transfers and stories from around the world.",
+leagueTitle:"Popular Leagues",
+minute:"min",halfTime:"Half Time",finished:"Finished"
+},
+fa:{
+home:"خانه",matches:"مسابقات",news:"اخبار",leagues:"لیگ‌ها",
+liveMatches:"مسابقات زنده",
+loading:"در حال دریافت مسابقات زنده...",
+noMatches:"در حال حاضر مسابقه زنده‌ای وجود ندارد.",
+loadError:"دریافت مسابقات ناموفق بود. لطفاً بعداً دوباره تلاش کنید.",
+newsTitle:"اخبار فوتبال",
+newsDesc:"جدیدترین اخبار فوتبال، نقل‌وانتقالات و داستان‌های دنیای فوتبال.",
+leagueTitle:"لیگ‌های محبوب",
+minute:"دقیقه",halfTime:"بین دو نیمه",finished:"پایان‌یافته"
+}
 };
 
-function toggleLanguage() {
-  currentLanguage = currentLanguage === "en" ? "fa" : "en";
+function toggleLanguage(){
+currentLanguage=currentLanguage==="en"?"fa":"en";
 
-  document.documentElement.lang = currentLanguage;
-  document.documentElement.dir =
-    currentLanguage === "fa" ? "rtl" : "ltr";
+document.documentElement.lang=currentLanguage;
+document.documentElement.dir=currentLanguage==="fa"?"rtl":"ltr";
+document.body.dir=document.documentElement.dir;
 
-  document.body.dir =
-    currentLanguage === "fa" ? "rtl" : "ltr";
-
-  document.querySelectorAll("[data-key]").forEach(element => {
-    const key = element.dataset.key;
-    element.textContent = translations[currentLanguage][key];
-  });
-
-  document.querySelector(".lang").textContent =
-    currentLanguage === "fa" ? "FA | EN" : "EN | FA";
+document.querySelectorAll("[data-key]").forEach(el=>{
+const key=el.dataset.key;
+if(translations[currentLanguage][key]){
+el.textContent=translations[currentLanguage][key];
 }
+});
+
+document.querySelector(".lang").textContent=
+currentLanguage==="fa"?"FA | EN":"EN | FA";
+
+loadMatches();
+}
+
+function esc(value){
+return String(value??"").replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+}[c]));
+}
+
+function statusText(status){
+if(status==="HT")return translations[currentLanguage].halfTime;
+if(["FT","AET","PEN"].includes(status))return translations[currentLanguage].finished;
+return status;
+}
+
+async function loadMatches(){
+const target=document.getElementById("matchesList");
+
+try{
+const response=await fetch("/.netlify/functions/football");
+
+if(!response.ok)throw new Error("Request failed");
+
+const data=await response.json();
+const fixtures=Array.isArray(data.response)?data.response:[];
+
+if(!fixtures.length){
+target.innerHTML='<div class="empty">'+
+translations[currentLanguage].noMatches+'</div>';
+return;
+}
+
+target.innerHTML=fixtures.map(item=>{
+const f=item.fixture||{};
+const league=item.league||{};
+const home=item.teams?.home||{};
+const away=item.teams?.away||{};
+const goals=item.goals||{};
+const s=f.status||{};
+
+const minute=s.elapsed!=null?
+s.elapsed+"′":statusText(s.short||"");
+
+return `
+<article class="match-card">
+<div class="match-top">
+<div class="league">
+${league.logo?'<img src="'+esc(league.logo)+'" alt="">':""}
+<span>${esc(league.name||"")} · ${esc(league.country||"")}</span>
+</div>
+<span class="live-tag">${esc(minute)}</span>
+</div>
+
+<div class="teams">
+<div class="team">
+${home.logo?'<img src="'+esc(home.logo)+'" alt="">':""}
+<span class="team-name">${esc(home.name||"")}</span>
+</div>
+
+<div class="score">${goals.home??0} - ${goals.away??0}</div>
+
+<div class="team">
+${away.logo?'<img src="'+esc(away.logo)+'" alt="">':""}
+<span class="team-name">${esc(away.name||"")}</span>
+</div>
+</div>
+
+<div class="match-foot">
+${esc(f.venue?.name||statusText(s.short||""))}
+</div>
+</article>
+`;
+}).join("");
+
+}catch(error){
+target.innerHTML='<div class="empty">'+
+translations[currentLanguage].loadError+'</div>';
+}
+}
+
+loadMatches();
+setInterval(loadMatches,60000);
 </script>
 
 </body>
 </html>
+
 
