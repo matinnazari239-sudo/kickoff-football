@@ -16,7 +16,7 @@ exports.handler = async () => {
     { id: 78, name: "Bundesliga" }
   ];
 
-  const season = 2026;
+  const season = 2024;
 
   try {
     const results = await Promise.all(
@@ -63,3 +63,4 @@ exports.handler = async () => {
     };
   }
 };
+
